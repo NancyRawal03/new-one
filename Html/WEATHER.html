@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    *{
+        margin: 0%;
+    }
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url(https://theforefrontmagazine.com/wp-content/uploads/2025/07/Rain.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+
+    }
+    .card{
+        width: 320px;
+        padding: 20px;
+        background-color:white ;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,.3);
+    }
+    input{
+        width: 100%;
+        padding: 10px;
+        margin: 15px 0;
+        border-radius: 8px;
+        border: 1px salmon;
+    }
+    .pic{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 800px;
+        padding: 50px;
+        border-radius: 20px;
+        background-color: rgb(236, 248, 248);
+    }
+    .hey{
+        padding: 20px;
+    }
+    button{
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        background-color: #007bff;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: #0056b3;
+    }
+    #weather{
+        margin-top: 20px;
+    }
+    #temp{
+        
+        color: #007bff;
+    }
+</style>
+
+</head>
+<body>
+    <div class="pic">
+    <div class="card">
+        <h2>Weather App</h2>
+        <input type="text" id="search" placeholder="city name">
+        <button onclick="getWeather()">Search</button>
+
+<div class="weather">
+    <h1 id="temp">--C</h1>
+     <h1 id="city">City</h1>
+      <h1 id="wind">Wind:--km/h</h1>
+       <h1 id="humidity">Humidity: --%</h1>
+
+</div>
+</div>
+
+<h2 class="hey">WEATHER APP </h2>
+    </div>
+
+<script src="Api.js"></script>
+
+
+        
+
+</body>
+</html>

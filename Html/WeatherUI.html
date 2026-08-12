@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+        }
+        body{
+            
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU1sYs_UeMju80mRxcboDGmbgXaKExyx0moH2Udzwu4g&s=10);
+            background-repeat: no-repeat;
+            background-size: 100%;
+            height: 100vh;
+        }
+        
+        .card{
+            
+            background-color: rgb(247, 248, 249);
+            padding: 50px;
+            width: 200px;
+            border-radius: 10px;
+        }
+        .parent{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 400px;
+        }
+        .hii{
+            padding: 90px;
+            color: aliceblue;
+        }
+        
+    </style>
+</head>
+<body>
+
+
+
+
+    <div class="parent">
+        <h1 class="hii">Weather-Info</h1>
+        
+    <div class="card">
+        <div class="weather" id="temp"></div>
+       <div class="h" id="nature"></div>
+
+
+    </div>
+
+    </div>
+    
+</body>
+<script>
+    const city = "London"
+    async function getWeather() {
+    const weather = await fetch(`https://wttr.in/${city}?format=j1`);
+    const result = await weather.json();
+document.getElementById("temp").innerHTML = 
+`
+<h1>${city}</h1>
+<p> Temperature: ${result.current_condition[0].temp_C}C</p>
+<p> Weather: ${result.current_condition[0].weatherDesc[0].value}</p>
+<p> Humidity: ${result.current_condition[0].humidity}%</p>
+<p> Windspeed: ${result.current_condition[0].windspeedKmph}km/h</p>
+`;
+
+
+}
+    
+    getWeather();
+    
+</script>
+</html>

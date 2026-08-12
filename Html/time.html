@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0%;
+        }
+        body{
+            background-image: url(https://png.pngtree.com/background/20250105/original/pngtree-aesthetic-night-sky-hd-phone-picture-image_15438259.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100vh;
+            background-position: 100%;
+            
+        }
+        .time{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 90px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="time" id="hlo">00:00:00 PM </div>
+</body>
+<script>
+    function setTime(){
+    let time = new Date()
+    
+
+    document.getElementById("hlo").innerText=`${time.getDate()}-${time.getMonth()}-${time.getFullYear()}
+    ${time.getHours()}:${time.getMinutes()}:${time.getSeconds()}
+    Day:${time.getDay()}`
+
+
+    }
+    setInterval(setTime,1000)
+</script>
+</html>

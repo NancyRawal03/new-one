@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+    }
+    body{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        animation: movekro 2s linear infinite alternate ;
+    }
+    .box{
+        height: 200px;
+        width: 200px;
+        background-color: aqua;
+        animation: movement 2s infinite ease-in-out ;
+    }
+   @keyframes movement{
+      from{
+     transform: translateX(100px);
+     background-color: antiquewhite;
+
+      }
+      to{
+      transform: translateX(-200px);
+      background-color: blue;
+      }
+    }
+    @keyframes movekro{
+        0%{
+            background-color: pink;
+        }
+        10%{
+            background-color: plum;
+
+        }
+        50%{
+            background-color: bisque;
+        }
+        100%{
+            background-color: rgb(158, 86, 225);
+        }
+    }
+
+
+</style>
+<body>
+    <div class="box"></div>
+</body>
+</html>
